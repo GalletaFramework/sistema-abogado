@@ -1,0 +1,7 @@
+# Configuración de VS Code e historial
+.vscode/
+.DS_Store
+*.log
+
+# Archivos temporales o respaldos locales
+*.bak
